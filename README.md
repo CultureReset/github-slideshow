@@ -1,3 +1,13 @@
+> **CultureReset copy of the GitHub Learning Lab "Introduction to GitHub" course repository (third-party training material, January 2021).**
+>
+> - **What it is:** a Jekyll + reveal.js slideshow that GitHub's course bot used to teach issues, branches and pull requests. The code is GitHub's and reveal.js's, not NEXT GENT's.
+> - **Does anything run from it:** no. It is not part of the Ghost box, Jarvis, Paperclip or the phone, and the owner gets nothing from it at runtime. It is a leftover training exercise; the last commit is from January 25, 2021.
+> - **License:** see `LICENSE` (from the course template) and reveal.js's own license under `node_modules/reveal.js/`.
+>
+> The original course README follows unchanged.
+
+---
+
 # Your GitHub Learning Lab Repository for Introducing GitHub
 
 Welcome to **your** repository for your GitHub Learning Lab course. This repository will be used during the different activities that I will be guiding you through. See a word you don't understand? We've included an emoji 📖 next to some key terms. Click on it to see its definition.
